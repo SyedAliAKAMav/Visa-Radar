@@ -27,7 +27,19 @@ The first prototype focuses on France short-stay tourist trip preparation for UK
 
 The case study covers business requirements, stakeholder analysis, AS-IS and TO-BE process mapping, customer journeys, MoSCoW prioritisation, user stories, acceptance criteria, requirements traceability and proposed success measures.
 
-[Read the business analysis case study](CASE_STUDY.md)
+### Portfolio evidence
+
+| Artefact | What it demonstrates |
+|---|---|
+| [Business analysis case study](CASE_STUDY.md) | Requirements, process maps, customer journey and traceability |
+| [Product walkthrough and verification](docs/PRODUCT_WALKTHROUGH.md) | Actual prototype behaviour, test evidence and limitations |
+| [Delivery backlog and acceptance plan](docs/DELIVERY_BACKLOG.md) | Epics, prioritisation, acceptance checks and proposed sprint planning |
+| [Jira-ready story import](docs/jira-backlog.csv) | Importable example backlog; not a live Jira export |
+| [Discovery workshop board](docs/WORKSHOP_BOARD.md) | Miro-ready workshop agenda and visual process maps |
+| [AI-assisted requirements review](docs/AI_REQUIREMENTS_REVIEW.md) | Worked example of critique, refinement and evidence-based acceptance criteria |
+| [Commercial discovery and options appraisal](docs/COMMERCIAL_DISCOVERY.md) | Market benchmark, options assessment, research plan and success measures |
+
+**Start here:** read the walkthrough, then review the AI requirements exercise and delivery backlog. The case study and prototype are AI-assisted and are not a commissioned client engagement. Jira and Miro materials are import-ready / board-ready examples, not evidence of actual use of those platforms.
 
 ## Market positioning
 
@@ -35,7 +47,7 @@ Desk research considered [Veeza AI](https://www.veeza.ai/en), [Atlys](https://ww
 
 ## Evidence and limitations
 
-The private prototype contains an automated rule-engine test suite; 13 tests passed in the original development environment. End-to-end browser verification was blocked in that environment and remains pending. No live AI integration, market traction, customer interviews, revenue or measured business impact is claimed.
+The private prototype's 13 automated rule-engine tests passed again on 15 December 2026. Inline Chromium checks also passed for checklist progress and the fictional date-gap warning; the 390px mobile viewport had no horizontal overflow in that tested state. Normal browser navigation was blocked, so persistence, file controls and deployed end-to-end verification remain pending. No live AI integration, market traction, customer interviews, revenue or measured business impact is claimed.
 
 ## Commercial confidentiality
 
