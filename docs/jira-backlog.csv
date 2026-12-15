@@ -1,0 +1,12 @@
+Issue Type,Summary,Description,Priority,Labels
+Story,VR-01 Record trip dates,"BR01: Given invalid date ordering, display a warning. Rule tests passed.",Highest,epic-discovery
+Story,VR-02 Link official guidance,"BR02: Show official guidance without eligibility claims.",Highest,epic-discovery
+Story,VR-03 Update checklist,"BR03: Mark one of nine items reviewed; progress shows 1 of 9. DOM checked.",Highest,epic-preparation
+Story,VR-04 Resume workspace,"BR03: Reload restores trip and task state; verification pending.",Highest,epic-preparation
+Story,VR-05 Flag date coverage gap,"BR04: Enter fictional insurance start after travel departure; display review warning. Engine and DOM checked.",Highest,epic-review
+Story,VR-06 Distinguish preparation from approval,"BR06: Reviewed tasks do not imply official approval.",Highest,epic-review
+Story,VR-07 Export summary,"BR05: Export includes preparation status and disclaimer. Browser verification pending.",High,epic-control
+Story,VR-08 Restore and delete local data,"BR05: Import restores state and confirmed deletion clears data. Verification pending.",High,epic-control
+Task,VR-09 Conduct usability sessions,"Proposed: observe consenting users with fictional trips.",High,epic-validation
+Task,VR-10 Explore willingness to pay,"Proposed: use non-leading interviews and compare alternatives.",Medium,epic-validation
+Task,VR-11 Investigate AI extraction,"Future: assess confirmation, privacy and feasibility before implementation.",Low,epic-future
